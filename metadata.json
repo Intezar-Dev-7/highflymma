@@ -1,0 +1,6 @@
+{
+  "name": "HIGHFLY MMA & GYM",
+  "description": "Train MMA, kickboxing, martial arts and fitness at HIGHFLY MMA & GYM in Mapusa, Goa. Train hard, build confidence and become stronger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

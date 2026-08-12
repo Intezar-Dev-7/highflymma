@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-red-650: #cb1313;
+  --color-red-550: #f12525;
+  --color-zinc-450: #898993;
+  --color-zinc-650: #494953;
+}
+
+/* Global scrollbar styling for a high-end black-ops look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border: 2px solid #09090b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cb1313;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #09090b;
+}
+
+/* Interactive element resets for a polished aesthetic */
+button, a, [role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus, a:focus, [role="button"]:focus {
+  outline: none;
+}
+
+@keyframes scrollUp {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.animate-scroll-up {
+  animation: scrollUp 28s linear infinite;
+}
+
